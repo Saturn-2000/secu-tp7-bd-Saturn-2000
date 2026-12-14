@@ -1,0 +1,20 @@
+
+/* Style général de la page */
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+.box { width: 700px; margin: 40px auto; background: white; border: 1px solid #ddd; padding: 10px; }
+
+/* Tableau */
+table { width: 100%; border-collapse: collapse; }
+th { background: #007bbd; color: white; padding: 10px; }
+td { padding: 10px; border-bottom: 1px solid #ddd; }
+
+/* Pied du tableau */
+.footer { display: flex; justify-content: space-between; background: #eee; padding: 10px; }
+
+/* Boutons */
+.buttons { text-align: right; margin-top: 10px; }
+.btn { display: inline-block; padding: 6px 10px; color: white; text-decoration: none; font-weight: bold; font-size: 14px; }
+.console { background: #b8860b; }
+.delete { background: red; }
+.update { background: black; }
+.add { background: #00b300; }

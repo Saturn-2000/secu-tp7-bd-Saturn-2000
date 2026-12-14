@@ -14,6 +14,6 @@ $st->execute([$_POST['valNom'], $_POST['valPrenom'], $_POST['valPoints']]);
 /*runs the request. $_POST[...] reads what the form sent, using the name attributes.
 The three values replace the three placeholders in order. */
 
-header("Location: persons.php");
+header("Location: index.php");
 // the redirection to another PHP page slide (93)
 exit;
